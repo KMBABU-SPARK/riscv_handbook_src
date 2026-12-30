@@ -1,0 +1,6 @@
+sim/*.vcd
+sim/*.vvp
+obj_dir/
+obj_sva/
+__pycache__/
+sim/cocotb_build/
